@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Shaun Gupte</title>
+  <meta name="description" content="Shaun Gupte — computer engineering student at the University of Michigan. Interested in computer architecture, high-performance computing, and robotics.">
+  <meta property="og:title" content="Shaun Gupte">
+  <meta property="og:description" content="Computer engineering student at the University of Michigan. Previously at Cerebras, Michigan's ARM Lab, and Drexel's Zhou Lab.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="pfp.jpg">
+  <link rel="apple-touch-icon" href="pfp.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <img class="pfp" src="pfp.jpg" alt="" width="64" height="64">
+      <h1>Shaun Gupte</h1>
+    </header>
+
+    <section aria-label="About">
+      <p>
+        I'm studying computer engineering and philosophy at the
+        University of Michigan. I'm interested in computer
+        architecture, high-performance computing, and robotics. You can reach me by
+        <a href="mailto:shgupte@umich.edu">email</a>.
+      </p>
+      <p>
+        I do have <a href="interests.html">interests</a> outside engineering!
+      </p>
+    </section>
+
+    <!-- EXPERIENCE
+         To add a role, copy one <li class="row"> block and edit the dates,
+         role, and <p class="desc"> description text. -->
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <ol class="rows" reversed>
+        <li class="row">
+          <span class="dates">Jan – May 2027</span>
+          <div>
+            <span class="role">HW/SW Co-Design Intern at <a href="https://www.cerebras.net">Cerebras</a> </span>
+            <p class="desc">Returning for the winter!</p>
+           
+          </div>
+        </li>
+        <li class="row">
+          <span class="dates">May – Aug 2026</span>
+          <div>
+            <span class="role">HW/SW Co-Design Intern at <a href="https://www.cerebras.net">Cerebras</a> </span>
+            
+            <p class="desc">Built core simulator functionality for next-gen <a href="https://www.youtube.com/watch?v=1LGwx7jzOK4">wafer architectures</a></p>
+           
+          </div>
+        </li>
+        <li class="row">
+          <span class="dates">Aug 2025 – Jan 2026</span>
+          <div>
+            <span class="role">Undergraduate Researcher at the <a href="https://arm.robotics.umich.edu/">ARM Lab</a></span>
+            
+            <p class="desc">Designed <a href="https://drive.google.com/file/d/1DhuGXiD1w4lh0pmQDoyXITcRXCiVHe4d/view">contact-aware RL policies</a> for dexterous manipulation</p>
+           
+          </div>
+        </li>
+        <li class="row">
+          <span class="dates">Jun – Aug 2025</span>
+          <div>
+            <span class="role">Robotics Research Intern at the <a href="https://zhourobotics.github.io/">Zhou Lab</a></span>
+            
+            <p class="desc">Built training infrastructure for VLA-based autonomous driving</p>
+           
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Interests live on their own tab: see interests.html -->
+
+    <footer>
+      <nav aria-label="Links">
+        <a href="https://github.com/shgupte">GitHub</a><span aria-hidden="true"> / </span><a href="https://www.linkedin.com/in/shaun-gupte">LinkedIn</a><span aria-hidden="true"> / </span><a href="mailto:shgupte@umich.edu">Email</a>
+      </nav>
+      <span class="local-time"><span id="local-time">Ann Arbor</span></span>
+    </footer>
+  </main>
+
+  <script>
+    // Footer clock: current time in Ann Arbor. Progressive enhancement —
+    // without JS the footer just reads "Ann Arbor".
+    (function () {
+      var el = document.getElementById('local-time');
+      if (!el || !window.Intl) return;
+      var fmt = new Intl.DateTimeFormat('en-US', {
+        hour: 'numeric', minute: '2-digit', timeZone: 'America/Detroit'
+      });
+      function tick() { el.textContent = fmt.format(new Date()) + ' in Ann Arbor'; }
+      tick();
+      setInterval(tick, 30000);
+    })();
+  </script>
+</body>
+</html>
